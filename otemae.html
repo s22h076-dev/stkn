@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>御園棚お点前シミュレーター（亭主側）</title>
+  <link rel="stylesheet" href="./css/otemae.css">
+</head>
+<body>
+  <header>御園棚 お点前シミュレーター（亭主側）</header>
+
+  <div id="stepBox">
+    <h2 id="title">準備中…</h2>
+    <p id="detail">「次へ」を押して開始します。</p>
+  </div>
+
+  <div id="controls">
+    <button onclick="prevStep()">◀ 戻る</button>
+    <button onclick="nextStep()">次へ ▶</button>
+    <button onclick="toggleLog()">📋 手順一覧</button>
+  </div>
+
+  <div id="progress"></div>
+  <div id="logBox"></div>
+
+  <script src="./js/script.js"></script>
+
+  <!-- ホームへ戻るボタン -->
+  <a href="index.html" class="home-button">🏠 ホームへ戻る</a>
+
+</body>
+</html>

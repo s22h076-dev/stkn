@@ -1,0 +1,84 @@
+body {
+  font-family: "Yu Gothic UI", sans-serif;
+  background-color: #f6f4f0;
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background-color: #8c7853;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+}
+
+#stepBox {
+  margin-top: 20px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#controls {
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 15px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #a58e6f;
+  color: #fff;
+  cursor: pointer;
+  margin: 3px;
+}
+button:hover {
+  background-color: #bfa57c;
+}
+
+#logBox {
+  display: none;
+  background: #fff;
+  width: 70%;
+  margin: 15px auto;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  text-align: left;
+  max-height: 400px;
+  overflow-y: scroll;
+}
+
+.logStep {
+  cursor: pointer;
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+}
+.logStep:hover {
+  background-color: #f4ecd8;
+}
+
+#progress {
+  margin-top: 8px;
+  color: #555;
+}
+
+.home-button {
+    display: block;
+    width: 90%;
+    margin: 1.5rem auto;
+    text-align: center;
+    background-color: #a68b5b;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background 0.3s;
+}

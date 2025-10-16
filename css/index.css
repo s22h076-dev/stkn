@@ -1,0 +1,56 @@
+body {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  background-image: url('background.jpg'); /* 和紙や畳風の画像を入れると◎ */
+  background-size: cover;
+  color: #2f2f2f;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 40px 10px;
+  border-bottom: 2px solid #c1a46d; /* 金茶色で和風の区切り */
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+main {
+  margin-top: 60px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu a {
+  display: block;
+  width: 200px;
+  padding: 15px;
+  background: #f9f3e7;
+  border: 2px solid #c1a46d;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #2f2f2f;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.menu a:hover {
+  background: #fff7da;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 80px;
+  font-size: 0.9em;
+  color: #555;
+  padding-bottom: 20px;
+}

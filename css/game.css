@@ -1,0 +1,107 @@
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background-color: #f7f3e9;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+header {
+  background: #fffdf6;
+  padding: 20px 10px;
+  border-bottom: 2px solid #c1a46d;
+}
+
+h1 {
+  font-size: 1.6em;
+  margin: 0;
+}
+
+.quiz-container {
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+#question {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.choice-btn {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 2px solid #c1a46d;
+  border-radius: 10px;
+  background-color: #fff;
+  font-size: 1em;
+  transition: all 0.3s;
+}
+
+.choice-btn:hover {
+  background-color: #fff5d6;
+}
+
+.correct {
+  background-color: #d2f8d2;
+  border-color: #68b868;
+}
+
+.wrong {
+  background-color: #f8d2d2;
+  border-color: #d96a6a;
+}
+
+#next-btn, #restart-btn {
+  background-color: #c1a46d;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 1em;
+  margin-top: 15px;
+}
+
+#next-btn:hover, #restart-btn:hover {
+  background-color: #b19052;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+#rank {
+  font-size: 1.1em;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.8em;
+  color: #555;
+  padding-bottom: 20px;
+}
+
+.home-button {
+    display: block;
+    width: 90%;
+    margin: 1.5rem auto;
+    text-align: center;
+    background-color: #a68b5b;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background 0.3s;
+}
